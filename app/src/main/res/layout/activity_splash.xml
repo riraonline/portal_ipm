@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_splash"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nb_bg_cream"
+    android:orientation="vertical">
+
+    <!-- Strip tri-warna IPM di bagian atas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="14dp"
+        android:orientation="horizontal">
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/nb_green" />
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/nb_yellow" />
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/nb_red" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="3dp" android:background="@color/nb_black" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <!-- Bingkai Logo IPM -->
+        <LinearLayout
+            android:layout_width="176dp"
+            android:layout_height="204dp"
+            android:background="@drawable/nb_card_white"
+            android:gravity="center"
+            android:padding="16dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/logo_ipm"
+                android:scaleType="fitCenter"
+                android:contentDescription="Logo Ikatan Pelajar Muhammadiyah" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/nb_badge_user"
+            android:paddingHorizontal="18dp"
+            android:paddingVertical="6dp"
+            android:text="PORTAL IPM"
+            android:textColor="@color/nb_black"
+            android:textSize="28sp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.06" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Ikatan Pelajar Muhammadiyah"
+            android:textColor="@color/nb_black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="Nuun wal Qalami wa maa Yasthuruun"
+            android:textColor="@color/nb_gray_text"
+            android:textSize="13sp"
+            android:textStyle="italic" />
+
+        <!-- Indikator Loading Kotak Neo Brutalisme -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <View android:id="@+id/dot1" android:layout_width="14dp" android:layout_height="14dp" android:background="@drawable/nb_dot_active" />
+            <View android:id="@+id/dot2" android:layout_width="14dp" android:layout_height="14dp" android:layout_marginHorizontal="10dp" android:background="@drawable/nb_dot_inactive" />
+            <View android:id="@+id/dot3" android:layout_width="14dp" android:layout_height="14dp" android:background="@drawable/nb_dot_inactive" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="MEMUAT..."
+            android:textColor="@color/nb_black"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="3dp" android:background="@color/nb_black" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:orientation="horizontal">
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/nb_red" />
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/nb_yellow" />
+        <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@color/nb_green" />
+    </LinearLayout>
+</LinearLayout>

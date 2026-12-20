@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.PortalIPM" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/nb_green</item>
+        <item name="colorOnPrimary">@color/nb_white</item>
+        <item name="colorSecondary">@color/nb_yellow</item>
+        <item name="colorOnSecondary">@color/nb_black</item>
+        <item name="android:windowBackground">@color/nb_bg_cream</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/nb_black</item>
+    </style>
+
+    <!-- Indikator aktif kuning tegas pada BottomNavigationView -->
+    <style name="NB.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/nb_yellow</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+</resources>

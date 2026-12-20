@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_login"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nb_bg_cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header Logo & Judul -->
+        <LinearLayout
+            android:layout_width="96dp"
+            android:layout_height="112dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/nb_card_yellow"
+            android:gravity="center"
+            android:padding="10dp">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/logo_ipm"
+                android:scaleType="fitCenter"
+                android:contentDescription="Logo IPM" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="PORTAL IPM"
+            android:textColor="@color/nb_black"
+            android:textSize="26sp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.05" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Silakan login untuk melanjutkan"
+            android:textColor="@color/nb_gray_text"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Card Form Neo Brutalisme -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/nb_card_white"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Input Username -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="USERNAME"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/nb_black"
+                android:letterSpacing="0.06" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+                <EditText
+                    android:id="@+id/etLoginUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/nb_input"
+                    android:hint="Masukkan username"
+                    android:inputType="text"
+                    android:paddingStart="44dp"
+                    android:paddingEnd="14dp"
+                    android:textColor="@color/nb_black"
+                    android:textColorHint="#888888"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:singleLine="true" />
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="start|center_vertical"
+                    android:layout_marginStart="14dp"
+                    android:src="@drawable/ic_person"
+                    android:importantForAccessibility="no" />
+            </FrameLayout>
+
+            <!-- Input Password -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="PASSWORD"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/nb_black"
+                android:letterSpacing="0.06" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+                <EditText
+                    android:id="@+id/etLoginPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/nb_input"
+                    android:hint="Masukkan password"
+                    android:inputType="textPassword"
+                    android:paddingStart="44dp"
+                    android:paddingEnd="48dp"
+                    android:textColor="@color/nb_black"
+                    android:textColorHint="#888888"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:singleLine="true" />
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="start|center_vertical"
+                    android:layout_marginStart="14dp"
+                    android:src="@drawable/ic_lock"
+                    android:importantForAccessibility="no" />
+                <ImageButton
+                    android:id="@+id/btnLoginTogglePassword"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="6dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_eye"
+                    android:contentDescription="Tampilkan password" />
+            </FrameLayout>
+
+            <!-- Input Status (Spinner: Admin / User) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="STATUS"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/nb_black"
+                android:letterSpacing="0.06" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/nb_input">
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="start|center_vertical"
+                    android:layout_marginStart="14dp"
+                    android:src="@drawable/ic_groups"
+                    android:importantForAccessibility="no" />
+                <Spinner
+                    android:id="@+id/spLoginStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    android:spinnerMode="dropdown" />
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="12dp"
+                    android:src="@drawable/ic_arrow_down"
+                    android:importantForAccessibility="no" />
+            </FrameLayout>
+
+            <!-- Tombol Login & Reset -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnLogin"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/nb_btn_green"
+                    android:text="LOGIN"
+                    android:textAllCaps="true"
+                    android:textColor="@color/nb_white"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-black"
+                    android:stateListAnimator="@null" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnLoginReset"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/nb_btn_white"
+                    android:text="RESET"
+                    android:textAllCaps="true"
+                    android:textColor="@color/nb_black"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-black"
+                    android:stateListAnimator="@null" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Link ke Register -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Belum punya akun? "
+                android:textColor="@color/nb_black"
+                android:textSize="14sp" />
+            <TextView
+                android:id="@+id/tvGoRegister"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/nb_badge_user"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="Buat di sini"
+                android:textColor="@color/nb_black"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

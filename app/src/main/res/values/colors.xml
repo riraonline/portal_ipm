@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nb_black">#111111</color>
+    <color name="nb_bg_cream">#FFFDF5</color>
+    <color name="nb_white">#FFFFFF</color>
+
+    <!-- Palet dari Logo IPM -->
+    <color name="nb_yellow">#FFE000</color>
+    <color name="nb_yellow_soft">#FFF6B3</color>
+    <color name="nb_green">#009B4D</color>
+    <color name="nb_green_soft">#D5F5E3</color>
+    <color name="nb_red">#DC2626</color>
+    <color name="nb_red_soft">#FFE2E2</color>
+
+    <color name="nb_gray_text">#4B5563</color>
+    <color name="nb_gray_locked">#E5E7EB</color>
+</resources>
