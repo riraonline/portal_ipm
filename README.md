@@ -11,7 +11,6 @@ Aplikasi ini mengusung gaya visual **Neo Brutalisme** dengan border hitam tegas 
 * [✨ Fitur Utama](#-fitur-utama)
 * [🔑 Data Akun untuk Login](#-data-akun-untuk-login)
 * [📸 Tampilan & Penjelasan Screenshot](#-tampilan--penjelasan-screenshot)
-* [🛠️ Struktur Proyek & Lokasi Screenshot](#-struktur-proyek--lokasi-screenshot)
 * [🚀 Cara Menjalankan Proyek](#-cara-menjalankan-proyek)
 * [👤 Identitas Pengembang](#-identitas-pengembang)
 
