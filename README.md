@@ -1,4 +1,4 @@
-# 📱 Portal IPM — Aplikasi Manajemen & Informasi Organisasi
+# 📱 Portal IPM | Aplikasi Manajemen & Informasi Organisasi
 
 ![Platform](https://img.shields.io/badge/Platform-Android-009B4D?style=for-the-badge&logo=android&logoColor=white) ![Language](https://img.shields.io/badge/Language-Java-FFE000?style=for-the-badge&logo=openjdk&logoColor=111111) ![UI Style](https://img.shields.io/badge/UI%20Style-Neo%20Brutalism-DC2626?style=for-the-badge) ![Status](https://img.shields.io/badge/Project-UTS%20IF702%20UNSIA-111111?style=for-the-badge)
 
@@ -52,29 +52,6 @@ Aplikasi ini mengusung gaya visual **Neo Brutalisme** dengan border hitam tegas 
 
 ---
 
-## 🔄 Alur Penggunaan Aplikasi
-
-```text
-[ SplashActivity (3 Detik) ]
-            │
-            ▼
-     [ LoginActivity ] ◄──────────┐
-       │           │              │
-       │           └─► [ RegisterActivity ]
-       │                 (Tombol Register: No Action)
-       │
-       ▼ (Validasi Username + Password + Status Spinner)
-[ DashboardActivity ]
-       ├── Tombol LOGOUT ──► Konfirmasi ──► Kembali ke LoginActivity
-       │
-       └── Bottom Navigation (3 Fragment):
-             ├── 1. BerandaFragment  (Grid Admin: 6 Fitur | User: 3 Fitur + Terkunci)
-             ├── 2. AgendaFragment   (Daftar Proker IPM | Admin: Bisa Tambah/Edit)
-             └── 3. ProfilFragment   (KTA Digital IPM, Hak Akses, Tentang IPM)
-```
-
----
-
 ## 🔑 Data Akun untuk Login
 
 Gunakan kredensial berikut untuk menguji perbedaan hak akses antara **Admin** dan **User**:
@@ -113,40 +90,6 @@ Gunakan kredensial berikut untuk menguji perbedaan hak akses antara **Admin** da
 
 ---
 
-## 🛠️ Struktur Proyek & Lokasi Screenshot
-
-Simpan seluruh file gambar screenshot di dalam folder **`screenshots/`** yang berada sejajar dengan folder `app/` dan file `README.md`:
-
-```text
-PortalIPM/
-├── README.md
-├── screenshots/                # <-- Taruh 9 file screenshot di sini
-│   ├── 01_splash.png
-│   ├── 02_login.png
-│   ├── 03_register.png
-│   ├── 04_admin_beranda.png
-│   ├── 05_admin_agenda.png
-│   ├── 06_admin_profil.png
-│   ├── 07_user_beranda.png
-│   ├── 08_user_agenda.png
-│   └── 09_user_profil.png
-└── app/src/main/
-    ├── AndroidManifest.xml
-    ├── java/com/example/portalipm/
-    │   ├── SplashActivity.java
-    │   ├── LoginActivity.java
-    │   ├── RegisterActivity.java
-    │   ├── DashboardActivity.java
-    │   ├── BerandaFragment.java
-    │   ├── AgendaFragment.java
-    │   └── ProfilFragment.java
-    └── res/
-        ├── color/nb_nav_selector.xml
-        ├── drawable/           # logo_ipm.png, ikon vektor & XML Neo Brutalisme
-        ├── layout/             # Layout Activity, Fragment & item Spinner
-        ├── menu/bottom_nav_menu.xml
-        └── values/             # colors.xml, strings.xml, themes.xml
-```
 
 ---
 
@@ -164,11 +107,3 @@ PortalIPM/
 6. Klik tombol **Run ▶** untuk membangun dan menjalankan aplikasi.
 
 ---
-
-## 👤 Identitas Pengembang
-
-* **Nama:** Richardin Rafsanjani
-* **Program Studi:** PJJ Informatika — Universitas Siber Asia
-* **Mata Kuliah:** Pemrograman Bergerak (IF702)
-* **Dosen Pengampu:** Andi Asvin Mahersatillah Suradi, S.Kom., M.T.
-* **Tahun Ajaran:** Semester Ganjil 2026/2027
