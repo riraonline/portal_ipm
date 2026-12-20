@@ -2,8 +2,6 @@
 
 ![Platform](https://img.shields.io/badge/Platform-Android-009B4D?style=for-the-badge&logo=android&logoColor=white) ![Language](https://img.shields.io/badge/Language-Java-FFE000?style=for-the-badge&logo=openjdk&logoColor=111111) ![UI Style](https://img.shields.io/badge/UI%20Style-Neo%20Brutalism-DC2626?style=for-the-badge) ![Status](https://img.shields.io/badge/Project-UTS%20IF702%20UNSIA-111111?style=for-the-badge)
 
-**Portal IPM** adalah aplikasi mobile Android berbasis **Java & XML** dengan studi kasus **Ikatan Pelajar Muhammadiyah (IPM)** untuk memenuhi tugas **Ujian Tengah Semester (UTS) Mata Kuliah Pemrograman Bergerak (IF702) — Universitas Siber Asia**.
-
 Aplikasi ini mengusung gaya visual **Neo Brutalisme** dengan border hitam tegas (`3dp`), bayangan offset keras tanpa blur, sudut kotak tajam, serta palet warna dari logo resmi IPM (**Kuning `#FFE000`**, **Hijau `#009B4D`**, **Merah `#DC2626`**, **Hitam `#111111`**, dan latar **Krem `#FFFDF5`**).
 
 ---
